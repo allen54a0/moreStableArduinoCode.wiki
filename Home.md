@@ -1,4 +1,4 @@
-Welcome to the moreStableArduinoCode wiki
+# Welcome to the moreStableArduinoCode wiki
 
 這個文件主要是提供Arduino 使用者一個簡單易用的 **Arduino運用程式架構概念**。
 
@@ -6,6 +6,9 @@ Welcome to the moreStableArduinoCode wiki
 
 
 只要參考這些準則與技巧進行程式撰寫，可以協助Arduino 使用者寫出可以執行24-365(每天跑24小時，一年365天)都不中斷服務的超級穩定程式。
+
+
+***
 
 
 本文件目錄如下: 
