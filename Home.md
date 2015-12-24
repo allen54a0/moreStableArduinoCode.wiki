@@ -8,6 +8,12 @@
 只要參考這些準則與技巧進行程式撰寫，可以協助Arduino 使用者寫出可以執行24-365(每天跑24小時，一年365天)都不中斷服務的超級穩定程式。
 
 
+大家可以根據這個流程圖來選擇需要使用的技巧。
+
+![](https://dl.dropboxusercontent.com/u/13515160/StableArduino%20Program/%E6%9B%B4%E7%A9%A9%E5%AE%9A%E7%9A%84ARDUINO.png)
+
+
+
 ***
 
 
