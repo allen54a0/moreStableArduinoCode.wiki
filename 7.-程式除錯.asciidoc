@@ -66,8 +66,9 @@ void loop() {
 
 執行結果
 
+-----------------------
 
-_#define DEBUG 1  _ 
+#define DEBUG 1 :
 
 Program Start
 Status DUMP
@@ -75,16 +76,12 @@ DEBUG  DUMP
 Status DUMP
 DEBUG  DUMP
 Status DUMP
-........
 
-
-
-_#define DEBUG 0  _ 
+#define DEBUG 0 :
 
 Program Start
 Status DUMP
 Status DUMP
 Status DUMP
-
 
 
